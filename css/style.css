@@ -1,0 +1,121 @@
+/* Variables */
+:root{
+    --color-1: #282417;
+    --color-2: #fffaf0;
+    --color-3: #8b552a;
+    --color-4: #ba833a;
+    --color-5: #95906a;
+    --color-6: #453e27;
+    --color-7: #5f3b1a;
+    --color-8: #d4a661;
+    
+}
+
+/* General styling */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Poppins;
+    background-color: var(--color-2);
+    color: var(--color-1);
+    scroll-behavior: smooth;
+}
+
+a{
+    text-decoration: none;
+    color: var(--color-2);
+}
+
+span{
+    color: var(--color-4);
+}
+
+section{
+    height: 100dvh;
+    transition: scroll 0.5s ease-in-out;
+    text-align: center;
+    padding-top: 120px;
+}
+
+section #titre-section{
+    color: #8b552a;
+    font-size: 1.5rem;
+
+}
+
+#about-text, #projrct-content, #skills-content {
+    display: flex;
+}
+
+/* Top nav bar */
+header{
+    background-color: var(--color-1);
+    padding: 25px;
+    color: var(--color-2);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+nav .nom{
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+header nav{
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav ul{
+    display: flex;
+    list-style-type: none;
+}
+
+header nav ul li{
+    margin-left: 40px;
+    align-self: center;
+}
+
+header nav ul li:hover a{
+    color: var(--color-4);
+    transition: 0.5s ease-in-out;
+}
+
+header nav ul li:hover a .underline{
+    transition: all 0.5s ease-in-out;
+    opacity: 1;
+}
+
+.active{
+    color: var(--color-4);
+}
+.active .underline{
+    opacity: 1;
+}
+
+.underline{
+    background-color: var(--color-4);
+    width: 100%;
+    height: 1px;
+    opacity: 0;
+}
+
+
+/* footer */
+footer{
+    background-color: var(--color-1);
+    color: var(--color-2);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+}
